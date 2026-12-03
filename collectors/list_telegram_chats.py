@@ -4,7 +4,7 @@ import sys
 
 from telethon import TelegramClient, utils
 
-from telegram_client import SESSION_PATH, get_telegram_config
+from collectors.telegram import SESSION_PATH, get_telegram_config
 
 
 def print_dialog(dialog: object) -> None:

@@ -4,7 +4,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from database import init_db, migrate_db
-from source_ingestion import (
+from collectors.ingestion import (
     IngestionResult,
     extract_text_links,
     ingest_text_with_links,

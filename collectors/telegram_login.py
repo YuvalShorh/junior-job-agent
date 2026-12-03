@@ -1,15 +1,14 @@
 import asyncio
 import getpass
-from pathlib import Path
 
 import qrcode
 from telethon import TelegramClient
 from telethon.errors import SessionPasswordNeededError
 
-from telegram_client import SESSION_PATH, get_telegram_config
+from collectors.telegram import PROJECT_ROOT, SESSION_PATH, get_telegram_config
 
 
-QR_IMAGE_PATH = Path(__file__).parent / "telegram_login_qr.png"
+QR_IMAGE_PATH = PROJECT_ROOT / "telegram_login_qr.png"
 
 
 async def login_with_qr() -> None:

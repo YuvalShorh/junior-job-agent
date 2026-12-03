@@ -10,6 +10,7 @@ __pycache__/
 *.sqlite*
 *.session
 *.session-*
+telegram_login_qr.png
 *.log
 node_modules/
 dashboard/dist/

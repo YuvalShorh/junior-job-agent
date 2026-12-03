@@ -24,7 +24,7 @@ from database import (
 )
 from job_page_reader import canonicalize_url, validate_public_url
 from models import JobPosting
-from source_ingestion import IngestionResult, ingest_job_url
+from collectors.ingestion import IngestionResult, ingest_job_url
 
 
 logger = logging.getLogger(__name__)

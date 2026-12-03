@@ -1,6 +1,6 @@
 import unittest
 
-from whatsapp_importer import (
+from collectors.whatsapp_export import (
     looks_like_job_message,
     parse_whatsapp_export,
 )

@@ -2,7 +2,7 @@ import os
 import unittest
 from unittest.mock import patch
 
-from job_sites_collector import (
+from collectors.job_sites import (
     collect_job_site,
     configured_seeds,
     is_job_listing_link,
@@ -119,17 +119,17 @@ class JobSitesCollectorTests(unittest.TestCase):
         seed = "https://www.drushim.co.il/jobs/search/junior/"
         self.assertEqual(seed_pages(seed, 3), [seed])
 
-    @patch("job_sites_collector.ingest_job_url", return_value=101)
+    @patch("collectors.job_sites.ingest_job_url", return_value=101)
     @patch(
-        "job_sites_collector.processed_job_url_exists",
+        "collectors.job_sites.processed_job_url_exists",
         return_value=False,
     )
     @patch(
-        "job_sites_collector.job_url_exists",
+        "collectors.job_sites.job_url_exists",
         side_effect=lambda url: url.endswith("/known"),
     )
     @patch(
-        "job_sites_collector.discover_job_links",
+        "collectors.job_sites.discover_job_links",
         return_value=[
             "https://example.com/jobs/known",
             "https://example.com/jobs/new",

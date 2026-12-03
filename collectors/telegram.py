@@ -16,7 +16,8 @@ from job_page_reader import read_job_page
 from pipeline import process_message
 
 
-LOG_PATH = Path(__file__).parent / "telegram_collector.log"
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+LOG_PATH = PROJECT_ROOT / "telegram_collector.log"
 
 logging.basicConfig(
     format=(
@@ -36,7 +37,7 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 URL_PATTERN = re.compile(r"https?://[^\s<>\]\[()]+")
-SESSION_PATH = Path(__file__).parent / "telegram_user"
+SESSION_PATH = PROJECT_ROOT / "telegram_user"
 NON_JOB_HOSTS = {
     "paypal.com",
     "paypal.me",

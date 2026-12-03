@@ -1,6 +1,6 @@
 import unittest
 
-from source_ingestion import extract_text_links, is_candidate_job_link
+from collectors.ingestion import extract_text_links, is_candidate_job_link
 
 
 class SourceIngestionTests(unittest.TestCase):

@@ -4,7 +4,7 @@ from types import SimpleNamespace
 from unittest.mock import patch
 
 from job_page_reader import canonicalize_url, html_to_text
-from telegram_client import (
+from collectors.telegram import (
     extract_message_links,
     get_telegram_config,
     is_candidate_job_link,
