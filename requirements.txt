@@ -1,0 +1,9 @@
+openai==3.57.0
+pydantic==2.14.4
+python-dotenv==1.2.4
+beautifulsoup4>=4.12,<5
+fastapi==0.163.1
+httpx==0.28.1
+qrcode[pil]>=8,<9
+Telethon==1.45.0
+uvicorn==0.54.0

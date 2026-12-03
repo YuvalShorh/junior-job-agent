@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "לוח המשרות שלי",
+  "short_name": "לוח משרות",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f7f5",
+  "theme_color": "#104640",
+  "icons": [
+    { "src": "/job-board-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/job-board-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

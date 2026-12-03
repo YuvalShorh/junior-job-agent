@@ -1,0 +1,17 @@
+.venv/
+.env*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.db
+*.db-*
+*.sqlite*
+*.session
+*.session-*
+*.log
+node_modules/
+dashboard/dist/
+.linkedin-build-check/
+tmp*/
